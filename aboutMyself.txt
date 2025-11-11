@@ -1,0 +1,8 @@
+Title: Miss
+Full Name: harini
+USN: 1WT24CS009
+Semester: Third
+Section: A
+Branch: Computer science Engineering
+Year of Admission: 2024
+College Name: GITW
