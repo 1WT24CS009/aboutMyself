@@ -3,6 +3,6 @@ Full Name: harini
 USN: 1WT24CS009
 Semester: Third
 Section: A
-Branch: Computer science Engineering
+Branch: Computer Science Engineering
 Year of Admission: 2024
-College Name: GITW
+College Name: Ghousia Institute Of Technology For Women
