@@ -10,3 +10,7 @@ College Name: GITW
 SSLC: Gulabi Girls Higher Secondary School 
 PUC: St.Anne's Pre University College for girls 
 UG Degree: 2 Year BE In Computer Science 
+<<<<<<< HEAD
+=======
+ 
+>>>>>>> c51019f (Updated the contents of aboutMyself.txt file successfully)
