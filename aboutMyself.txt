@@ -5,5 +5,11 @@ Semester: Third
 Section: A
 Branch: Computer Science Engineering
 Year of Admission: 2024
+<<<<<<< HEAD
 College Name: Ghousia Institute Of Technology For Women
 
+=======
+College Name: GITW
+
+ 
+>>>>>>> feature-branch
