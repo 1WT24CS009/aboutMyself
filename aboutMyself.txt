@@ -5,4 +5,12 @@ Semester: Third
 Section: A
 Branch: Computer Science Engineering
 Year of Admission: 2024
+<<<<<<< HEAD
 College Name: Ghousia Institute Of Technology For Women
+=======
+College Name: GITW
+SSLC: Gulabi Girls Higher Primary School
+PUC: St Anne's PU College For Girls 
+UG Degree: 2 Year in Computer Science Engineering
+ 
+>>>>>>> feature-branch
