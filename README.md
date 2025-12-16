@@ -1,5 +1,5 @@
 Title: Miss
-Full Name: Harini
+Full Name: harini
 USN: 1WT24CS009
 Semester: Third
 Section: A
